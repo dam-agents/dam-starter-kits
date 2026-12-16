@@ -52,3 +52,7 @@ kits:
     publisher:
       name: Simon Gentner
       url: https://github.com/simon-gentner
+  - url: https://github.com/adigidh/bottleneck-finder-starter-kit
+    publisher:
+      name: Aditya Gidh
+      url: https://github.com/adigidh
